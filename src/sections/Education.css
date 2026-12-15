@@ -26,41 +26,19 @@
   line-height: 1.8;
 }
 
-/* Timeline */
+/* Education card */
 
-.education-timeline {
+.education-card {
   position: relative;
+  max-width: 800px;
   padding-left: 55px;
-}
-
-/* Vertical connecting line */
-
-.education-timeline::before {
-  content: "";
-  position: absolute;
-  top: 12px;
-  bottom: 35px;
-  left: 16px;
-  width: 1px;
-  background: #d8d0c2;
-}
-
-/* Individual education entry */
-
-.education-item {
-  position: relative;
-  padding: 0 0 55px;
-}
-
-.education-item:last-child {
-  padding-bottom: 0;
 }
 
 /* Number marker */
 
 .education-marker {
   position: absolute;
-  left: -55px;
+  left: 0;
   top: 0;
 
   width: 33px;
@@ -147,23 +125,14 @@
     margin-bottom: 45px;
   }
 
-  .education-timeline {
+  .education-card {
     padding-left: 45px;
   }
 
-  .education-timeline::before {
-    left: 13px;
-  }
-
   .education-marker {
-    left: -45px;
     width: 27px;
     height: 27px;
     font-size: 0.7rem;
-  }
-
-  .education-item {
-    padding-bottom: 42px;
   }
 
   .education-details {
