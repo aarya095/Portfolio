@@ -6,6 +6,7 @@ import About from "./sections/About";
 import Contact from "./sections/Contact";
 import Education from "./sections/Education";
 import Projects from "./sections/Projects";
+import { Analytics } from "@vercel/analytics/next"
 
 function App() {
   return (
@@ -21,6 +22,8 @@ function App() {
       </main>
 
       <Footer />
+
+      <Analytics />
     </>
   );
 }
