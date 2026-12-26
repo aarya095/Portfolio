@@ -1,4 +1,3 @@
-
 .home-section {
   width: 100%;
   padding: 0.1rem 0;
@@ -166,5 +165,74 @@
 
   .home-caption {
     gap: 0.5rem;
+  }
+}
+
+
+/* =================================
+   Hero entrance animations
+================================= */
+
+/* Background image: gentle zoom */
+
+.home-landscape {
+  animation: landscape-reveal 2s ease-out both;
+}
+
+@keyframes landscape-reveal {
+  from {
+    transform: scale(1.08);
+  }
+
+  to {
+    transform: scale(1);
+  }
+}
+
+/* Common text reveal */
+
+.hero-reveal {
+  opacity: 0;
+  animation: text-reveal 0.8s ease-out forwards;
+}
+
+@keyframes text-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Heading appears first */
+
+.hero-heading {
+  animation-delay: 0.3s;
+}
+
+/* Description follows */
+
+.hero-description {
+  animation-delay: 0.65s;
+}
+
+/* Caption appears last */
+
+.hero-caption {
+  animation-delay: 1.1s;
+}
+
+/* Respect reduced motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+  .home-landscape,
+  .hero-reveal {
+    animation: none;
+    opacity: 1;
+    transform: none;
   }
 }

@@ -14,20 +14,19 @@ function Home() {
         <div className="home-overlay"></div>
 
         <div className="home-content">
-
-          <h1>
+          <h1 className="hero-reveal hero-heading">
             Hey, I'm Aarya.
             <br />
             <span>Glad you found your way here.</span>
           </h1>
 
-          <p className="home-description">
-            Curious mind. Problem solver. Learning, experimenting, building and exploring ideas. 
+          <p className="home-description hero-reveal hero-description">
+            Curious mind. Problem solver. Learning, experimenting,
+            building and exploring ideas.
           </p>
-          
         </div>
 
-        <div className="home-caption">
+        <div className="home-caption hero-reveal hero-caption">
           <span>Somewhere in the mountains</span>
         </div>
       </div>
