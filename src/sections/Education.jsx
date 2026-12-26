@@ -1,6 +1,7 @@
 
 import "./Education.css";
 
+
 const education = {
   chapter: "THE PRESENT CHAPTER",
   institution: "Atharva College of Engineering",

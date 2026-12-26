@@ -1,8 +1,10 @@
 
 .education-section {
   max-width: 1100px;
-  margin: 100px auto;
-  padding: 0 24px;
+  margin: 100px auto 0;
+  padding: 80px 24px 0;
+
+  border-top: 1px solid #d8d0c2;
 }
 
 /* Section heading */

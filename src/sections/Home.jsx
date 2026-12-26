@@ -22,13 +22,9 @@ function Home() {
           </h1>
 
           <p className="home-description">
-            I'm an engineering student who enjoys exploring technology,
-            figuring things out, and making things along the way.
+            Curious mind. Problem solver. Learning, experimenting, building and exploring ideas. 
           </p>
-
-          <a href="#projects" className="text-link">
-            Take a look around <span>→</span>
-          </a>
+          
         </div>
 
         <div className="home-caption">
