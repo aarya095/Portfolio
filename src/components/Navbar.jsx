@@ -9,7 +9,7 @@ function Navbar() {
       </a>
 
       <nav className="navbar-links" aria-label="Main navigation">
-        {/* <a href="#about">About</a> */}
+        <a href="#about">About</a>
         <a href="#education">Education</a>
         {/* <a href="#projects">Projects</a> */}
         <a href="#contact">Contact</a>
